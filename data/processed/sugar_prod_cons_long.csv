@@ -1,0 +1,115 @@
+country,year,consumption,production,prod_cons_gap,market_type
+India,2016,25500,22200,-3300,Importer
+European Union,2016,15441,15505,64,Exporter
+China,2016,15600,9300,-6300,Importer
+United States,2016,10979,8137,-2842,Importer
+Brazil,2016,10550,39150,28600,Exporter
+Indonesia,2016,6186,2050,-4136,Importer
+Russia,2016,5872,6200,328,Exporter
+Pakistan,2016,5100,6825,1725,Exporter
+Mexico,2016,4769,6314,1545,Exporter
+Egypt,2016,2950,2270,-680,Importer
+Turkey,2016,2739,2500,-239,Importer
+Iran,2016,2655,1770,-885,Importer
+Thailand,2016,2680,10033,7353,Exporter
+Philippines,2016,2190,2500,310,Exporter
+Vietnam,2016,1838,1520,-318,Importer
+Japan,2016,2031,720,-1311,Importer
+Colombia,2016,1900,2300,400,Exporter
+South Africa,2016,1960,1607,-353,Importer
+United Kingdom,2016,1983,897,-1086,Importer
+India,2017,26500,34309,7809,Exporter
+European Union,2017,17000,19508,2508,Exporter
+China,2017,15700,10300,-5400,Importer
+United States,2017,10930,8430,-2500,Importer
+Brazil,2017,10600,38870,28270,Exporter
+Indonesia,2017,6375,2100,-4275,Importer
+Russia,2017,6112,6560,448,Exporter
+Pakistan,2017,5300,7225,1925,Exporter
+Mexico,2017,4512,6371,1859,Exporter
+Egypt,2017,3050,2320,-730,Importer
+Turkey,2017,2728,2500,-228,Importer
+Iran,2017,2448,2190,-258,Importer
+Thailand,2017,2580,14710,12130,Exporter
+Philippines,2017,2250,2100,-150,Importer
+Vietnam,2017,1756,1540,-216,Importer
+Japan,2017,2063,830,-1233,Importer
+Colombia,2017,1764,2500,736,Exporter
+South Africa,2017,1961,2064,103,Exporter
+United Kingdom,2017,1896,1364,-532,Importer
+India,2018,27500,34300,6800,Exporter
+European Union,2018,17000,16750,-250,Importer
+China,2018,15800,10760,-5040,Importer
+United States,2018,10982,8164,-2818,Importer
+Brazil,2018,10600,29500,18900,Exporter
+Indonesia,2018,7055,2200,-4855,Importer
+Russia,2018,6021,6080,59,Exporter
+Pakistan,2018,5400,5270,-130,Importer
+Mexico,2018,4317,6812,2495,Exporter
+Egypt,2018,3100,2405,-695,Importer
+Turkey,2018,2784,2700,-84,Importer
+Iran,2018,2492,1575,-917,Importer
+Thailand,2018,2480,14581,12101,Exporter
+Philippines,2018,2300,2100,-200,Importer
+Vietnam,2018,1573,1300,-273,Importer
+Japan,2018,1980,780,-1200,Importer
+Colombia,2018,1858,2400,542,Exporter
+South Africa,2018,1770,2257,487,Exporter
+United Kingdom,2018,1900,1133,-767,Importer
+India,2019,27000,28900,1900,Exporter
+European Union,2019,16600,16556,-44,Importer
+China,2019,15400,10400,-5000,Importer
+United States,2019,11173,7392,-3781,Importer
+Brazil,2019,10650,30300,19650,Exporter
+Indonesia,2019,7356,2250,-5106,Importer
+Russia,2019,6120,7800,1680,Exporter
+Pakistan,2019,5600,5400,-200,Importer
+Mexico,2019,4349,5596,1247,Exporter
+Egypt,2019,3250,2740,-510,Importer
+Turkey,2019,2999,2750,-249,Importer
+Iran,2019,2216,1180,-1036,Importer
+Thailand,2019,2360,8294,5934,Exporter
+Philippines,2019,2300,2150,-150,Importer
+Vietnam,2019,1768,850,-918,Importer
+Japan,2019,1960,820,-1140,Importer
+Colombia,2019,1860,2350,490,Exporter
+South Africa,2019,1520,2295,775,Exporter
+United Kingdom,2019,1700,1191,-509,Importer
+India,2020,28000,33760,5760,Exporter
+European Union,2020,16600,14717,-1883,Importer
+China,2020,15500,10500,-5000,Importer
+United States,2020,11000,8436,-2564,Importer
+Brazil,2020,10150,42050,31900,Exporter
+Indonesia,2020,7445,2130,-5315,Importer
+Russia,2020,6018,5750,-268,Importer
+Pakistan,2020,5750,6010,260,Exporter
+Mexico,2020,4202,6175,1973,Exporter
+Egypt,2020,3340,2780,-560,Importer
+Turkey,2020,2910,2800,-110,Importer
+Iran,2020,2571,1750,-821,Importer
+Thailand,2020,2480,7570,5090,Exporter
+Philippines,2020,2000,2100,100,Exporter
+Vietnam,2020,1984,810,-1174,Importer
+Japan,2020,1854,800,-1054,Importer
+Colombia,2020,1875,2220,345,Exporter
+South Africa,2020,1670,2106,436,Exporter
+United Kingdom,2020,1700,900,-800,Importer
+India,2021,28500,34700,6200,Exporter
+European Union,2021,16750,15800,-950,Importer
+China,2021,15800,10600,-5200,Importer
+United States,2021,11000,8446,-2554,Importer
+Brazil,2021,10200,39920,29720,Exporter
+Indonesia,2021,7500,2200,-5300,Importer
+Russia,2021,6000,6100,100,Exporter
+Pakistan,2021,5900,6840,940,Exporter
+Mexico,2021,4192,6158,1966,Exporter
+Egypt,2021,3430,2855,-575,Importer
+Turkey,2021,2940,2800,-140,Importer
+Iran,2021,2721,1950,-771,Importer
+Thailand,2021,2500,10603,8103,Exporter
+Philippines,2021,2200,2100,-100,Importer
+Vietnam,2021,2120,890,-1230,Importer
+Japan,2021,1919,830,-1089,Importer
+Colombia,2021,1900,2400,500,Exporter
+South Africa,2021,1710,2174,464,Exporter
+United Kingdom,2021,1700,1000,-700,Importer
