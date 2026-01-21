@@ -11,5 +11,10 @@ This repository contains a data analysis case study developed in Jupyter noteboo
 ## Tools
 Python · Pandas · NumPy · Jupyter Notebook · Matplotlib/Seaborn
 
-## Author
-Erika Gonzalez
+
+**Erika Gonzalez**  
+Marketing & Data Analytics | Business Intelligence  
+MBA | International Background  
+
+🔗 [LinkedIn](https://www.linkedin.com/)  
+🔗 [GitHub](https://github.com/)
