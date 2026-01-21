@@ -1,4 +1,4 @@
-# Case Study — Data Analysis
+# Data Driven Market Insights Business Case
 
 ## Overview
 This repository contains a data analysis case study developed in Jupyter notebooks. It covers data preparation, exploratory analysis, and final insights.
